@@ -1,0 +1,6 @@
+{
+  "name": "分钟越界",
+  "expression": "60 * * * *",
+  "dialect": "vixie",
+  "note": "见证 CS003：60 不是合法的分钟"
+}

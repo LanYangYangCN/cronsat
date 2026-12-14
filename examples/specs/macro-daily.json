@@ -1,0 +1,6 @@
+{
+  "name": "宏 @daily",
+  "expression": "@daily",
+  "dialect": "vixie",
+  "note": "见证 CS032：宏要展开给人看"
+}

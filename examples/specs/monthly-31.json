@@ -1,0 +1,6 @@
+{
+  "name": "每月 31 日",
+  "expression": "0 0 31 * *",
+  "dialect": "vixie",
+  "note": "见证 CS023：读起来像每月最后一天"
+}

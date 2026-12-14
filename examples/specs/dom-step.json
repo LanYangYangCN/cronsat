@@ -1,0 +1,6 @@
+{
+  "name": "每十天",
+  "expression": "0 0 */10 * *",
+  "dialect": "vixie",
+  "note": "基线：日字段带步长"
+}

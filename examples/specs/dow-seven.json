@@ -1,0 +1,6 @@
+{
+  "name": "星期字段用 7",
+  "expression": "0 0 * * 7",
+  "dialect": "vixie",
+  "note": "见证 CS031：0 与 7 都是周日"
+}

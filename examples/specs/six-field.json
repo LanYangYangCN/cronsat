@@ -1,0 +1,6 @@
+{
+  "name": "六字段",
+  "expression": "0 0 * * * *",
+  "dialect": "vixie",
+  "note": "见证 CS001：第 6 段是命令，不是秒"
+}

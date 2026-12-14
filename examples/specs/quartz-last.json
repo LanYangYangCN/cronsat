@@ -1,0 +1,6 @@
+{
+  "name": "Quartz 的 L",
+  "expression": "0 0 L * *",
+  "dialect": "vixie",
+  "note": "见证 CS005：Vixie 不认 L"
+}

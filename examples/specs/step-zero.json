@@ -1,0 +1,6 @@
+{
+  "name": "步长为零",
+  "expression": "*/0 * * * *",
+  "dialect": "vixie",
+  "note": "见证 CS004：除以 0 没有定义"
+}

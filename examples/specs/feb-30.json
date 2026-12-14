@@ -1,0 +1,6 @@
+{
+  "name": "二月三十日",
+  "expression": "0 0 30 2 *",
+  "dialect": "vixie",
+  "note": "见证 CS020：这个日历里不存在这一天"
+}

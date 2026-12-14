@@ -1,0 +1,6 @@
+{
+  "name": "每七分钟",
+  "expression": "*/7 * * * *",
+  "dialect": "vixie",
+  "note": "见证 CS034：最后一跳只有 4 分钟"
+}

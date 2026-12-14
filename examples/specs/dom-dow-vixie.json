@@ -1,0 +1,6 @@
+{
+  "name": "十三号或星期五（声明 vixie）",
+  "expression": "0 0 13 * 5",
+  "dialect": "vixie",
+  "note": "见证 CS033：另一种读法差 36 倍"
+}

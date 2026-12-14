@@ -1,0 +1,7 @@
+{
+  "name": "预算不足",
+  "expression": "0 0 30 2 *",
+  "dialect": "vixie",
+  "budget": 1000,
+  "note": "见证 CS040：扫 1000 天没找到不等于不存在"
+}

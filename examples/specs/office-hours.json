@@ -1,0 +1,6 @@
+{
+  "name": "工作日九点",
+  "expression": "0 9 * * 1-5",
+  "dialect": "vixie",
+  "note": "基线：只受星期约束"
+}

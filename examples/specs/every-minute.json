@@ -1,0 +1,6 @@
+{
+  "name": "每分钟",
+  "expression": "* * * * *",
+  "dialect": "vixie",
+  "note": "见证 CS024：一天 1440 次"
+}

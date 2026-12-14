@@ -1,0 +1,6 @@
+{
+  "name": "闰日",
+  "expression": "0 0 29 2 *",
+  "dialect": "vixie",
+  "note": "见证 CS021 / CS022：四年一次，不是一年一次"
+}
